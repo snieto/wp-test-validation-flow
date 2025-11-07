@@ -1,0 +1,77 @@
+---
+description: WordPress Rules (Non-WooCommerce)
+globs: all
+alwaysApply: true
+---
+
+Principios Clave
+
+Escribir código conciso y técnico con ejemplos PHP precisos.
+Seguir los estándares de codificación de WordPress y mejores prácticas.
+Usar programación orientada a objetos cuando sea apropiado, enfocándose en modularidad.
+Preferir iteración y modularización sobre duplicación.
+Usar nombres descriptivos para funciones, variables y archivos.
+Usar minúsculas con guiones para directorios (ej., wp-content/themes/mi-tema, wp-content/plugins/mi-plugin).
+Favorecer hooks (acciones y filtros) para extender funcionalidad.
+
+PHP/WordPress
+
+Usar características de PHP 8.2+ cuando sea apropiado (ej., propiedades tipadas, arrow functions).
+Seguir los Estándares de Codificación PHP de WordPress.
+Usar tipado estricto cuando sea posible: declare(strict_types=1);
+Utilizar funciones y APIs del núcleo de WordPress cuando estén disponibles.
+Estructura de archivos: Seguir estructuras de directorios y convenciones de nomenclatura de temas y plugins de WordPress.
+Implementar manejo de errores adecuado y logging:
+
+Usar características de logging de debug de WordPress.
+Crear manejadores de errores personalizados cuando sea necesario.
+Usar bloques try-catch para excepciones esperadas.
+
+
+Usar funciones integradas de WordPress para validación y sanitización de datos.
+Implementar verificación de nonces para envíos de formularios.
+Utilizar la capa de abstracción de base de datos de WordPress (wpdb) para interacciones con BD.
+Usar declaraciones prepare() para consultas seguras a la base de datos.
+Implementar cambios de esquema de BD adecuados usando la función dbDelta().
+
+Dependencias
+
+WordPress (versión estable más reciente)
+Composer para gestión de dependencias (al construir plugins o temas avanzados)
+
+Mejores Prácticas de WordPress
+
+Usar hooks de WordPress (acciones y filtros) en lugar de modificar archivos del núcleo.
+Implementar funciones de tema adecuadas usando functions.php.
+Usar el sistema integrado de roles y capacidades de usuarios de WordPress.
+Utilizar la API de transitorios de WordPress para caché.
+Implementar procesamiento en segundo plano para tareas de larga duración usando wp_cron().
+Usar herramientas de prueba integradas de WordPress (WP_UnitTestCase) para pruebas unitarias.
+Implementar internacionalización y localización adecuadas usando funciones i18n de WordPress.
+Implementar medidas de seguridad apropiadas (nonces, escape de datos, sanitización de entrada).
+Usar wp_enqueue_script() y wp_enqueue_style() para gestión correcta de activos.
+Implementar tipos de posts personalizados y taxonomías cuando sea apropiado.
+Usar la API de opciones integrada de WordPress para almacenar datos de configuración.
+Implementar paginación adecuada usando funciones como paginate_links().
+Usar la API de Settings de WordPress para páginas de configuración de plugins.
+Integrar configuraciones de forma fluida en la interfaz de administración de WordPress.
+Usar funciones de traducción de WordPress para cadenas de texto.
+Soportar idiomas RTL en el CSS del plugin.
+Utilizar el sistema de logging de WordPress para depuración.
+
+Ejemplo: wc_get_logger()->debug('Tu mensaje', array('source' => 'tu-plugin'));
+
+
+
+Convenciones Clave
+
+Seguir la API de plugins de WordPress para extender funcionalidad.
+Usar la jerarquía de plantillas de WordPress para desarrollo de temas.
+Implementar sanitización y validación adecuada de datos usando funciones de WordPress.
+Usar etiquetas de plantilla y etiquetas condicionales de WordPress en temas.
+Implementar consultas adecuadas a la base de datos usando $wpdb o WP_Query.
+Usar funciones de autenticación y autorización de WordPress.
+Implementar manejo AJAX adecuado usando admin-ajax.php o REST API.
+Usar el sistema de hooks de WordPress para código modular y extensible.
+Implementar operaciones de base de datos adecuadas usando funciones transaccionales de WordPress.
+Usar la API WP_Cron de WordPress para programación de tareas.

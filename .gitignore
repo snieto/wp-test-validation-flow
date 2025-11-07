@@ -1,0 +1,101 @@
+# EXTENSIONS
+############
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.swp
+*.t3x
+*.tar.gz
+*.tar
+*.zip
+
+# TEMPORAL FILES
+################
+/tmp/
+.tmp_*
+
+# PROJECT FOLDERS
+#################
+/log/
+/db/dumps/
+
+# WORDPRESS
+###########
+/target/wp-config.php
+/target/*-local-config.php
+/target/wp-content/uploads/
+/target/wp-content/upgrade/
+/target/wp-content/backup*
+/target/wp-content/ewww
+
+/target/sitemap.xml
+/target/sitemap_index.xml
+/target/sitemap.xml.gz
+
+/target/wp-content/plugins/query-monitor/
+
+/target/wp-content/plugins/wp-all-import*
+/target/wp-content/plugins/wp-all-export*
+/target/wp-content/plugins/wordpress-importer/
+
+# CACHE UNTRACKED FILES AND PLUGINS
+# #################################
+/target/wp-content/advanced-cache.php
+/target/wp-content/autoptimize_404_handler.php
+/target/wp-content/db.php
+/target/wp-content/object-cache.php
+/target/wp-content/cache/
+/target/wp-content/et-cache/
+/target/wp-content/plugins/w3-total-cache/
+/target/wp-content/w3tc-config/
+/target/wp-content/wp-rocket-config/
+/target/wp-content/plugins/nginx-helper
+/target/wp-content/plugins/wp-optimize
+
+# COMMON FILES
+##############
+/_old/
+/bin/dev*
+/target/robots.txt
+/target/.htaccess
+/target/.maintenance
+/target/nginx.conf
+
+## OS GENERATED FILES
+#####################
+.DS_Store
+.DS_Store?
+.localized
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+[Tt]humbs.db
+sftp-config.json
+.well-known
+.bash*
+.vi*
+.vscode
+.idea
+.php-ini
+.php-version
+.devilbox
+
+# LOGS, DATABASES AND MISC
+# ########################
+*.log
+*.sqlite
+*.sass-cache
+/target/wp-content/plugins/easy-wp-smtp/logs/
+
+# PLESK
+#######
+/plesk-stat/
+
+# VERIFICATIONS
+###############
+/target/google*
+/target/siteaudit-*.txt

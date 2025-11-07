@@ -1,0 +1,33 @@
+/**
+ * Admin styles for Bissi ACF Validator
+ */
+
+.bissi-acf-validator-page .wrap {
+    margin: 20px 20px 0 0;
+}
+
+.bissi-acf-validator-page .description {
+    margin: 15px 0;
+    color: #666;
+}
+
+.bissi-acf-validator-page .wp-list-table .column-missing_fields {
+    width: 40%;
+}
+
+.bissi-acf-validator-page .wp-list-table .column-actions {
+    width: 120px;
+}
+
+.bissi-acf-validator-page .wp-list-table .column-title {
+    width: 25%;
+}
+
+.bissi-acf-validator-page .wp-list-table .column-date {
+    width: 15%;
+}
+
+.bissi-acf-validator-page .wp-list-table .column-status {
+    width: 10%;
+}
+
