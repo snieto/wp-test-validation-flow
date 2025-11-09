@@ -1,0 +1,23 @@
+/*
+Theme Name: BISSI Modern 2025
+Theme URI: https://github.com/snieto/wp-test-validation-flow
+Author: BISSI Team
+Author URI: https://github.com/snieto
+Description: Tema moderno de WordPress 2025 para BISSI con Tailwind CSS, SASS y Vite. Diseñado para gestión de contenido de seguridad social con interfaz limpia y profesional.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bissi-modern
+Tags: custom-colors, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks, accessibility-ready
+
+BISSI Modern 2025 WordPress Theme, (C) 2025
+BISSI Modern 2025 is distributed under the terms of the GNU GPL.
+*/
+
+/*
+ * Los estilos compilados se cargan desde dist/css/
+ * Este archivo es requerido por WordPress para reconocer el tema
+ */
