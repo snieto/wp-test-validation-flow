@@ -1,5 +1,17 @@
 # Repository Guidelines
 
+## 📚 Documentation Index
+
+This repository contains comprehensive documentation for the BISSI project:
+
+- **[README.md](README.md)** - Project overview, quick start, and general information
+- **[INSTALL.md](INSTALL.md)** - Detailed installation and configuration guide
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** - Technical architecture documentation
+- **[CLAUDE.md](CLAUDE.md)** - Guide for working with Claude AI on this project
+- **[AGENTS.md](AGENTS.md)** - This file: Development guidelines and standards
+
+---
+
 ## Project Structure & Module Organization
 The WordPress application lives entirely in `target/`, which mirrors `/var/www/html` inside the container. Custom business logic ships as plugins under `target/wp-content/plugins/bissi-*` (`includes/` for PHP orchestration, `assets/` for JS/CSS). Database seeds (`bissi.sql`, `bissi_shortened.sql`) and helper scripts (`import_bissi.php`, `bissi_importer_claude.php`) sit at `target/` root. Keep any new tooling outside `target/wp-content` unless it must run inside WordPress.
 
